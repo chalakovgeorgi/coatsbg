@@ -1,0 +1,130 @@
+<html>
+<head>
+<style>
+	
+		body.supposedFix {
+	  margin: 0;
+	  padding: 0;
+	  width: 100%;
+	  }
+	  ul.inline-list-right-margin {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		text-align: left;
+	  }
+
+	  ul.inline-list-right-margin li {
+		display: inline-block;
+		margin-right: 15px;
+	  }
+	  
+	  ul.inline-list-left-margin {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		text-align: right;
+	  }
+
+	  ul.inline-list-left-margin li {
+		display: inline-block;
+		margin-left: 15px;
+	  }
+	  
+	  a.logoLink {
+		color: black;
+		text-decoration: none;
+	  }
+	  
+	  a.defaultTextLink {
+		  color: black;
+		  transition: color 0.3s ease;
+		  text-decoration: none;
+	  }
+
+	  a.defaultTextLink:hover {
+	  color: #b4a58e;
+	  text-decoration: none;
+	  }
+	  
+	  div.bottom-line {
+      border-bottom: 1px solid;
+      padding-bottom: 10px;
+	  border-color: #babcbf
+      }
+	</style>
+</head>
+
+<body class = "supposedFix">
+	<div style = "height: 7%; width: 100%; float: left; background-color: #29201f"> <!-- SALE INFORMATION -->
+		<div style = "height: 100%; width: 48%; float: left">
+			<p align = "right" style = "color: white"> ОТСТЪПКА ЗА ПЪРВАТА СЕДМИЦА НА COATS.BG </p>
+		</div>
+		
+		<div style = "height:100%; width:4%; float: left"> <p align = "center" style = "color:white"> | </p> </div>
+		
+		<div style = "height: 100%; width: 48%; float: left">
+			<p align = "left" style = "color:white"> -50% ОТ ВСИЧКИ ПАЛТА С КОД FIRSTWEEKCOATSBG2026 ! </p>
+		</div>
+	</div>
+	
+	<div class = "bottom-line" style = "height: 10%; width: 100%; float: left"> <!-- TOP MENU -->
+		<div style = "height: 100%; width: 2%; float: left"> </div>
+		
+		<div style = "height: 100%; width: 8%; float: left">
+			<a class = "logoLink" href = "home.html"> <h1 style = "font-family:cambria"> coats.bg </h1> </a> <!-- logo -->
+		</div>
+		
+		<div style = "height: 100%; width: 1%; float: left"> </div>
+		<div style = "height: 100%; width: 1%; float: left">
+			<h1 align = "center"> | </h1>
+		</div>
+		<div style = "height: 100%; width: 1%; float: left"> </div>
+		
+		<div style = "height: 100%; width: 50%; float: left">
+			<div style = "height:25%; width: 100%; float: left"> </div>
+			<div style = "height:75%; width: 100%; float: left">
+				<ul class="inline-list-right-margin">
+					<a class = "defaultTextLink" href = "forMen.html"> <li> <p> МЪЖЕ </p> </li> </a>
+					<a class = "defaultTextLink" href = "forWomen.html"> <li> <p> ЖЕНИ </p> </li> </a>
+					<a class = "defaultTextLink" href = "forKids.html"> <li> <p> ДЕЦА </p> </li> </a>
+				</ul>
+			</div>
+		</div>
+		
+		<div style = "height: 100%; width: 34%; float: left">
+			<div style = "height:25%; width: 100%; float: left"> </div>
+			<div style = "height:75%; width: 100%; float: left">
+				<ul class="inline-list-left-margin">
+					<li> <a class = "defaultTextLink" href = "login.html"> <p> ВХОД </p> </a> </li>
+					<li> <a class = "defaultTextLink" href = "cart.html"> <p> КОШНИЦА </p> </a> </li>
+					<li> <a class = "defaultTextLink" href = "aboutus.html"> <p> ЗА НАС </p> </a> </li>
+				</ul>
+			</div>
+		</div>
+		
+		<div style = "height: 100%; width: 3%; float: left"> </div>
+	</div>
+	
+	<div style = "height:83%; width:100%; float: left; position: relative; overflow: hidden">
+		<div style = "height:100%; width: 100%; float: left; position: absolute; z-index: 1"> 
+			<img src = "images\login1.jpg" style = "height:100%; width: 100%">
+		</div>
+		<div style = "height:100%; width: 35%; float: left; position: relative; z-index: 2"> </div>
+		<div style = "margin-top: 40px; height:75%; width: 30%; float: left; position: relative; z-index: 2; background-color: #24211E; border-radius: 20px">
+			<form action = "" method = "post">
+				<p style = "margin: 0px; margin-left: 15px; margin-top: 30px; font-size: 35px; font-family: Consolas; color: #F2DDCC"> E-mail: </p>
+				<input type = "email" name = "loginEmail" style = "border-radius: 5px; color: #FFEAD5; background-color: #292522; height: 12%; width: 90%; margin-left: 15px;  font-size: 25px">
+				<p style = "margin: 0px; margin-left: 15px; margin-top: 20px; font-size: 35px; font-family: Consolas; color: #F2DDCC"> Парола: </p>
+				<input type = "password" name = "loginPassword" style = "border-radius: 5px; color: #FFEAD5; background-color: #292522; height: 12%; width: 90%; margin-left: 15px; font-size: 25px">
+				<br>
+				<button style = "border-radius: 5px; color: #FFEAD5; background-color: #292522; margin-top: 20px; margin-bottom: 20px; height: 10%; width: 90%; margin-left: 15px; font-size: 20px; font-family: Consolas"> Log in </button>
+				<a href = "" style = "color: #F2DDCC"> <p style = "margin: 0px" align = "center"> Нямате регистрация? </p> </a>
+				<a href = "" style = "color: #F2DDCC"> <p style = "margin: 0px" align = "center"> Забравихте си паролата? </p> </a>
+			</form>
+		</div>
+	</div>
+	
+</body>
+
+</html>
